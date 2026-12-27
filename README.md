@@ -69,11 +69,10 @@ Driven by curiosity, creativity and the desire to turn ideas into meaningful dig
 
 ---
 
+
 ## 04 // Contribution Activity
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SamPurna023&bg_color=0D1117&color=9B59FF&line=9B59FF&point=FFFFFF&area=true&hide_border=true"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SamPurna023/SamPurna023/output/github-contribution-grid-snake-dark.svg"/>
@@ -84,6 +83,8 @@ Driven by curiosity, creativity and the desire to turn ideas into meaningful dig
 
 ---
 
+
+
 <details>
 <summary><b>05 // Open Source Achievements</b></summary>
 
@@ -91,14 +92,12 @@ Driven by curiosity, creativity and the desire to turn ideas into meaningful dig
 
 <div align="center">
 
-<a href="https://gssoc.girlscript.tech/leaderboard">
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/Postman%20White.png" width="85"/>
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/1.png" width="85"/>
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/2.png" width="85"/>
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/3.png" width="85"/>
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/4.png" width="85"/>
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/5.png" width="85"/>
-</a>
+<img src="./assets/badges/postman.png" width="85"/>
+<img src="./assets/badges/1.png" width="85"/>
+<img src="./assets/badges/2.png" width="85"/>
+<img src="./assets/badges/3.png" width="85"/>
+<img src="./assets/badges/4.png" width="85"/>
+<img src="./assets/badges/5.png" width="85"/>
 
 </div>
 
