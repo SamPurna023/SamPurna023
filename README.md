@@ -51,19 +51,21 @@ Driven by curiosity, creativity and the desire to turn ideas into meaningful dig
 
 ---
 
+
 ## 03 // GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SamPurna023&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9B59FF&icon_color=9B59FF&text_color=C9D1D9&rank_icon=github" height="170"/>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=SamPurna023&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9B59FF&icon_color=9B59FF&text_color=C9D1D9" height="170"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamPurna023&layout=compact&hide_border=true&bg_color=0D1117&title_color=9B59FF&text_color=C9D1D9" height="170"/>
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SamPurna023&layout=compact&hide_border=true&bg_color=0D1117&title_color=9B59FF&text_color=C9D1D9" height="170"/>
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=SamPurna023&hide_border=true&background=0D1117&ring=9B59FF&fire=9B59FF&currStreakLabel=9B59FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
 
 </div>
+
 
 ---
 
